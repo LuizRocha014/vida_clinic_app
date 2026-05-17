@@ -1,0 +1,32 @@
+name: vida_clinic_app
+description: "VidaClinic — aplicativo Flutter com pacote patient_module."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  patient_module:
+    path: ../patient_module
+
+  componentes_lr:
+    path: ../Flutter_X_Components_Flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
